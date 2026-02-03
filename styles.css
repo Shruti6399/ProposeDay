@@ -1,0 +1,132 @@
+body {
+      margin: 0;
+      height: 100vh;
+      background: url("/image1.jpeg")
+        no-repeat center center / cover;
+      font-family: 'Segoe UI', sans-serif;
+      display: flex;
+      justify-content: center;
+      align-items: center;
+      text-align: center;
+      overflow: hidden;
+      color: white;
+    }
+
+    .overlay {
+      background: rgba(0, 0, 0, 0.6);
+      padding: 25px;
+      border-radius: 18px;
+      width: 90%;
+      max-width: 380px;
+      z-index: 2;
+    }
+
+    h1 {
+      font-size: 1.9rem;
+      margin-bottom: 10px;
+    }
+
+    p {
+      font-size: 1rem;
+      line-height: 1.4;
+      margin-bottom: 20px;
+    }
+
+    #emoji {
+      font-size: 3.2rem;
+      position: fixed;
+      cursor: pointer;
+      transition: transform 0.15s ease, top 0.25s ease, left 0.25s ease;
+      z-index: 80;
+    }
+
+    #emoji:active {
+      transform: scale(1.2);
+    }
+
+    #promise {
+      display: none;
+      margin-top: 18px;
+      font-size: 1.1rem;
+      animation: fadeIn 1.2s ease-in-out;
+    }
+
+    /* ❤️ I LOVE YOU SECTION ❤️ */
+    #loveContainer {
+      position: fixed;
+      inset: 0;
+      display: none;
+      justify-content: center;
+      align-items: center;
+      background: url("/image1.jpeg")
+        no-repeat center center / cover;
+      z-index: 10;
+    }
+
+    #loveMessage {
+      background: rgba(0, 0, 0, 0.55);
+      padding: 30px 35px;
+      border-radius: 22px;
+      font-size: 2.2rem;
+      color: #ffb6c1;
+      animation: loveReveal 2s ease forwards;
+      box-shadow: 0 0 25px rgba(255, 182, 193, 0.6);
+    }
+
+    @keyframes fadeIn {
+      from { opacity: 0; }
+      to { opacity: 1; }
+    }
+
+    /* Romantic opening animation */
+    @keyframes loveReveal {
+      0% {
+        opacity: 0;
+        transform: scale(0.4);
+      }
+      60% {
+        opacity: 1;
+        transform: scale(1.05);
+      }
+      100% {
+        transform: scale(1);
+      }
+    }
+    /* ❤️ I LOVE YOU FULL SCREEN ❤️ */
+#loveContainer {
+  position: fixed;
+  inset: 0;
+  display: none;
+  justify-content: center;
+  align-items: center;
+  background: url("/image2.jpeg")
+    no-repeat center center / cover;
+  z-index: 20;
+}
+
+#loveMessage {
+  background: rgba(0, 0, 0, 0.6);
+  padding: 35px 45px;
+  border-radius: 24px;
+  font-size: 2.3rem;
+  color: #ffb6c1;
+  text-align: center;
+  box-shadow: 0 0 30px rgba(255, 182, 193, 0.7);
+  animation: loveAnimation 2.2s ease forwards;
+}
+
+/* Romantic animation */
+@keyframes loveAnimation {
+  0% {
+    opacity: 0;
+    transform: scale(0.3) rotate(-5deg);
+  }
+  60% {
+    opacity: 1;
+    transform: scale(1.05) rotate(2deg);
+  }
+  100% {
+    transform: scale(1) rotate(0);
+  }
+}
+
